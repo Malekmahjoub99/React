@@ -1,0 +1,71 @@
+.card-description-scroll {
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.footer {
+  background-color: #171923;
+  color: #fff;
+  padding: 20px 8% 15px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-bottom: 30px;
+}
+
+.footer-brand h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  color: #b0b0b0;
+  max-width: 250px;
+}
+
+.footer-links,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.footer a {
+  color: #b0b0b0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #8b5cf6;
+}
+
+.footer-contact p {
+  color: #b0b0b0;
+  margin: 0;
+}
+
+.footer-bottom {
+  border-top: 1px solid #343744;
+  padding-top: 15px;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
